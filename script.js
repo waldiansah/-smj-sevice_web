@@ -1,5 +1,5 @@
 function hubungiWA() {
-  const nomor = '6281234567890';
+  const nomor = '082156742585';
   const pesan = 'Halo, saya ingin servis motor';
   const url = `https://wa.me/${nomor}?text=${encodeURIComponent(pesan)}`;
   window.open(url, '_blank');

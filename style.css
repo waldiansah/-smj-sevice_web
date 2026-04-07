@@ -255,3 +255,57 @@ h1 {
       0 0 30px #ff3300;
   }
 }
+/* Efek neon kontak */
+.kontak-text {
+  color: #00ff99;
+  font-weight: bold;
+
+  text-shadow:
+    0 0 5px #00ff99,
+    0 0 10px #00ff99,
+    0 0 20px #00cc66;
+
+  animation: kontakBlink 1.5s infinite alternate;
+}
+
+/* Animasi kedip */
+@keyframes kontakBlink {
+  0% {
+    opacity: 1;
+    text-shadow:
+      0 0 5px #00ff99,
+      0 0 10px #00ff99,
+      0 0 20px #00cc66;
+  }
+  50% {
+    opacity: 0.6;
+    text-shadow:
+      0 0 2px #00ff99,
+      0 0 5px #00cc66;
+  }
+  100% {
+    opacity: 1;
+    text-shadow:
+      0 0 10px #f4faf8,
+      0 0 20px #3e3f3e,
+      0 0 30px #fcf3f3;
+  }
+}
+#kontak h2,
+#kontak p {
+  color: #faf3f3;
+  font-weight: bold;
+  animation: kedip 1.5s infinite;
+}
+
+@keyframes kedip {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}
